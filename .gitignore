@@ -1,0 +1,8 @@
+# Local data — never commit personal health data
+*.log
+*-log.md
+Health-Master-Log.md
+.DS_Store
+.env
+*.local
+.claude/
